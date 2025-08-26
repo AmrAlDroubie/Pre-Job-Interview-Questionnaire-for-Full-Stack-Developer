@@ -1,1 +1,0 @@
-# Pre-Job-Interview-Questionnaire-for-Full-Stack-Developer
